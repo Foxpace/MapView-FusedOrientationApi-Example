@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+  <title>Map orientation on Android</title>
+  <defs>
+    <linearGradient id="tile" x2="1" y2="1">
+      <stop stop-color="#175D82"/>
+      <stop offset="1" stop-color="#143637"/>
+    </linearGradient>
+  </defs>
+  <rect x="3" y="3" width="122" height="122" rx="30" fill="url(#tile)"/>
+  <g fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+    <circle cx="64" cy="64" r="42" opacity=".5"/>
+    <path d="M80 30 49 58l30 12z" fill="#FEAF75" stroke="#FEAF75"/>
+    <path d="M48 98 49 58l30 12z" fill="#fff"/>
+  </g>
+</svg>
